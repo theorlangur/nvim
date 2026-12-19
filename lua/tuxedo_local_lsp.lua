@@ -48,7 +48,9 @@ local function config_lsp(caps, default_on_attach)
   --local clangd_path = "/home/orlangur/myapps/cpp/toolchains/llvm18/bin/clangd"
   --
   -- local clangd_path = "/home/orlangur/.espressif/tools/esp-clang/esp-18.1.2_20240912/esp-clang/bin/clangd"
-  local clangd_path = "/home/theorlangur/myapps/cpp/cpp_indexer/clangd.releases/clangd.jul2025.pch.1.07/bin/clangd"
+  -- local clangd_path = "/home/theorlangur/myapps/cpp/cpp_indexer/clangd.releases/clangd.jul2025.pch.1.07/bin/clangd"
+  local clangd_path = "/home/theorlangur/myapps/cpp/cpp_indexer/clangd.releases/clangd_nov2026/bin/clangd"
+
   -- local clangd_path = "/usr/bin/clangd"
   -- local clangd_path = "/home/theorlangur/myapps/cpp/cpp_indexer/llvm-project/build_dbg/bin/clangd"
   -- local clangd_path = "/home/theorlangur/myapps/cpp/cpp_indexer/llvm-project/build_asan/bin/clangd"
