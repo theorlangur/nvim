@@ -46,5 +46,18 @@ vim.keymap.set('n', '<leader><leader>g', ':Neogit<cr>', { desc = "Neogit" })
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
 
+--[[
+/home/theorlangur/myapps/rust/format-column-rs/target/release/format-columns 
+--seps "," //separators
+--exclude "1{}" //ignore from column analysis anything that's inside {} already at first level
+--exclude "1()" //ignore from column analysis anything that's inside () already at first level
+--line_start_to_ignore "//" //ignore lines starting with //
+--align "left" //column alignment (separators are still at column boundaries)
+--fill " " //character to fill
+]]
+vim.keymap.set('v', '<leader>ob', ':!/home/theorlangur/myapps/rust/format-column-rs/target/release/format-columns --seps "," --exclude "1{}" --exclude "1()" --line_start_to_ignore "//" --align "left" --fill " "<cr>')
+
 vim.lsp.enable({'clangd', 'lua_ls', 'rust_analyzer'})
 
+-- vim.opt.packpath:prepend(vim.fn.stdpath('data') .. '/site')
+-- require('pack.opencode')
