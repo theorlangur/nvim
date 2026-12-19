@@ -61,3 +61,6 @@ vim.lsp.enable({'clangd', 'lua_ls', 'rust_analyzer'})
 
 -- vim.opt.packpath:prepend(vim.fn.stdpath('data') .. '/site')
 -- require('pack.opencode')
+
+-- Ukrainian keyboard layout: keymap equivalents + built-in normal-mode keys
+require 'ukrainian_keys'
